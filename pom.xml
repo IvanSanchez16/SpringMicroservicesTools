@@ -10,7 +10,7 @@
 	</parent>
 	<groupId>io.github.ivansanchez16</groupId>
 	<artifactId>spring-microservices-tools</artifactId>
-	<version>2.0.0</version>
+	<version>2.0.1</version>
 	<name>${project.groupId}:${project.artifactId}</name>
 	<description>Utility classes for microservices develop</description>
 	<url>https://github.com/IvanSanchez16/SpringMicroservicesTools.git</url>
@@ -239,6 +239,19 @@
 					<autoPublish>true</autoPublish>
 				</configuration>
 			</plugin>
+
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <annotationProcessorPaths>
+                        <path>
+                            <groupId>org.projectlombok</groupId>
+                            <artifactId>lombok</artifactId>
+                        </path>
+                    </annotationProcessorPaths>
+                </configuration>
+            </plugin>
 		</plugins>
 	</build>
 

@@ -244,7 +244,7 @@ class DefaultRequest implements Request {
 
             // If the request fails, and we try to grab the response with other class than string
             // the exception is propagated ignoring the configuration
-            if (!classType.getName().equalsIgnoreCase("String")) {
+            if (!String.class.equals(classType)) {
                 throw webClientResponseException;
             }
 
